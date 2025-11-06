@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="report-a-product.css" />
+    <link rel="icon" href="../images/logo.svg" />
+    <title>Report a product</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo-parent" id="frameContainer">
+        <img class="logo-icon" alt="medcheck-logo" src="../images/logo.svg" />
+        <a href="../homepage/homepage.html" class="medcheck">Medcheck</a>
+      </div>
+      <nav>
+        <button class="nav-btn">
+          <a href="../homepage/homepage.html">Home</a>
+        </button>
+        <div class="service-dropdown">
+          <button class="nav-btn">Our Services</button>
+          <div class="service-content">
+            <a href="../verify-product/verify-product.html">Verify Product</a>
+            <a href="../report-a-product/report-a-product.html"
+              >Report Product</a
+            >
+            <a href="../awareness/awareness.html">Awareness</a>
+          </div>
+        </div>
+        <div class="more-dropdown">
+          <button class="nav-btn">More</button>
+          <div class="more-content">
+            <a href="../testimonials/testimonials.html" target="_blank"
+              >Testimonies</a
+            >
+            <a href="../our-team/our-team.html">Our Teams</a>
+            <a href="../Faq/Faq.html">FAQS</a>
+            <a href="../history/history.html" class="offline">History</a>
+            <a href="../about-us/about-us.html">About US</a>
+            <a href="../contact-us/contact-us.html">Contact Us</a>
+          </div>
+        </div>
+      </nav>
+      <div class="nav2">
+        <!-- bell icon -->
+        <div class="dropdown offline2" id="dropdown">
+          <img
+            class="group-child"
+            alt=""
+            src="../images/notification-2-fill.svg"
+            id="dropbell"
+          />
+          <img src="../images/Ellipse 8.svg" alt="" />
+          <!-- <div class="notification">
+            <div class="item">
+              <img src="../images/dropdown-image.svg" alt="profile" />
+              <div class="info">
+                <h5>Miss Jennifer <a href="#">View</a></h5>
+                <p>Fake product everywhere</p>
+                <span>20m ago</span>
+              </div>
+            </div>
+            <div class="item">
+              <img src="../images/dropdown-image.svg" alt="profile" />
+              <div class="info">
+                <h5>Miss Jennifer <a href="#">View</a></h5>
+                <p>Fake product everywhere</p>
+                <span>20m ago</span>
+              </div>
+            </div>
+            <div class="item">
+              <img src="../images/dropdown-image.svg" alt="profile" />
+              <div class="info">
+                <h5>Miss Jennifer <a href="#">View</a></h5>
+                <p>Fake product everywhere</p>
+                <span>20m ago</span>
+              </div>
+            </div>
+            <div class="item">
+              <img src="../images/dropdown-image.svg" alt="profile" />
+              <div class="info">
+                <h5>Miss Jennifer <a href="#">View</a></h5>
+                <p>Fake product everywhere</p>
+                <span>20m ago</span>
+              </div>
+            </div>
+            <div class="item">
+              <img src="../images/dropdown-image.svg" alt="profile" />
+              <div class="info">
+                <h5>Miss Jennifer <a href="#">View</a></h5>
+                <p>Fake product everywhere</p>
+                <span>20m ago</span>
+              </div>
+            </div>
+          </div> -->
+        </div>
+
+        <img
+          class="group-item offline2"
+          src="../images/Ellipse 1.svg"
+          alt=""
+          id="profilePic"
+        />
+
+        <div class="dropdown-2 offline2">
+          <img
+            class="group-inner"
+            alt=""
+            src="../images/expand-up-down-line.svg"
+            id="frameIcon1"
+          />
+          <div class="dropdown-content-1">
+            <div class="link">
+              <a href="../user-profile/user-profile.html">Profile</a>
+            </div>
+            <div class="link">
+              <a href="../history/history.html">History</a>
+            </div>
+            <div class="link">
+              <a href="../index.html" class="logloglog">Logout</a>
+            </div>
+          </div>
+        </div>
+        <div class="hamburger">
+          <button class="dropdownbtn">
+            <img src="../images/menu-line.svg" alt="" />
+          </button>
+          <div id="myDropdown" class="dropdown-content">
+            <ul>
+              <li class="menu">
+                <a class="service" href="../verify-product/verify-product.html"
+                  >Verify Product</a
+                >
+              </li>
+              <li class="menu">
+                <a
+                  class="service"
+                  href="../report-a-product/report-a-product.html"
+                  >Report Product</a
+                >
+              </li>
+              <li class="menu">
+                <a class="service" href="../awareness/awareness.html"
+                  >Awareness</a
+                >
+              </li>
+              <li class="menu">
+                <a class="service offline" href="../user-profile/user-profile.html"
+                  >Profile</a
+                >
+              </li>
+              <li class="menu">
+                <a class="service offline" href="../history/history.html">History</a>
+              </li>
+              <li class="menu">
+                <a class="service" href="../community-gist/community-gist.html"
+                  >Community</a
+                >
+              </li>
+              <li class="menu">
+                <a class="service" href="../testimonials/testimonials.html"
+                  >Testimonies</a
+                >
+              </li>
+              <li class="menu">
+                <a class="service" href="../our-team/our-team.html">Our Team</a>
+              </li>
+              <li class="menu">
+                <a class="service" href="../about-us/about-us.html">About Us</a>
+              </li>
+              <li class="menu">
+                <a class="service" href="../contact-us/contact-us.html"
+                  >Contact Us</a
+                >
+              </li>
+              <li class="menu">
+                <a
+                  class="service offline"
+                  href="../signin/signin.html"
+                  class="logloglog"
+                  >Logout</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main>
+      <div class="report-a-product-parent">
+        <b class="report-a-product">Report A Product</b>
+
+        <div id="rpt-container"></div>
+        <form class="frame-parent" id="reportForm">
+          <div class="emails-input-parent">
+            <div class="emails-input">
+              <label for="product-name"
+                ><img
+                  class="vuesaxlinearuser-icon"
+                  alt=""
+                  src="../images/user.svg"
+              /></label>
+              <input
+                id="productName"
+                type="text"
+                placeholder="Product Name"
+                required
+              />
+            </div>
+            <div class="emails-input">
+              <label for="product-name"
+                ><img
+                  class="vuesaxlinearuser-icon"
+                  alt=""
+                  src="../images/location.svg"
+              /></label>
+              <input
+                type="text"
+                placeholder="Location"
+                id="location"
+                required
+              />
+            </div>
+            <div class="frame-group">
+              <div class="frame-wrapper">
+                <div class="title-wrapper">
+                  <div class="title">Category</div>
+                </div>
+              </div>
+              <div id="list1" class="dropdown-check-list" tabindex="100">
+                <select id="category" class="select" required>
+                  <option value="" class="anchor">Select</option>
+                  <option value="beverages">Beverages</option>
+                  <option value="drugs">Drugs & Pharmaceuticals</option>
+                  <option value="cosmetics">Cosmetics & Personal Care</option>
+                  <option value="chemical">Chemicals & Household</option>
+                  <option value="devices">Medical Devices</option>
+                </select>
+              </div>
+            </div>
+            <div class="emails-input">
+              <label for="issues-input">
+                <img
+                  class="vuesaxlinearuser-icon"
+                  alt=""
+                  src="../images/note.svg"
+              /></label>
+              <input
+                id="description"
+                type="text"
+                placeholder="Description of Issue"
+              />
+            </div>
+            <button type="submit" id="openPopup" class="verify-1">
+              Save report
+            </button>
+          </div>
+          <div class="emails-input-group">
+            <div class="emails-input">
+              <label for="nafdac-number">
+                <img
+                  class="vuesaxlinearuser-icon"
+                  alt="megin pen"
+                  src="../images/magicpen.svg"
+              /></label>
+              <input
+                id="nafdacReg"
+                type="text"
+                placeholder="NAFDAC Number e.g A4-5576"
+                required
+              />
+            </div>
+            <div class="emails-input">
+              <label for="batch-no">
+                <img
+                  class="vuesaxlinearuser-icon"
+                  alt=""
+                  src="../images/dashboard-fill.svg"
+              /></label>
+              <input
+                type="text"
+                id="batchNo"
+                placeholder="Batch Number (optional)"
+              />
+            </div>
+            <div class="frame-container">
+              <div class="frame-wrapper">
+                <b class="upload-photo">Upload Photo </b>
+              </div>
+              <div class="upload-container">
+                <h3>Upload Photo</h3>
+                <p>Tap to upload a photo of the product</p>
+                <label for="fileUpload" class="upload-btn">Upload</label>
+                <input
+                  id="fileUpload"
+                  class="input"
+                  accept="image/*"
+                  type="file"
+                  hidden
+                />
+              </div>
+            </div>
+            <button id="openPopup" class="verify">Save report</button>
+
+            <button type="submit" class="verify">Save report</button>
+          </div>
+        </form>
+      </div>
+    </main>
+    <!-- ===== Footer Section ===== -->
+    <footer class="footer">
+      <div class="footer-logo">
+        <img src="../images/logo.svg" alt="" /><a
+          href="../homepage/homepage.html"
+          >Medcheck</a
+        >
+      </div>
+      <hr class="divider" />
+      <!-- Footer Links -->
+      <div class="footer-links">
+        <div class="links">
+          <h4>Help</h4>
+          <ul>
+            <li><a href="../contact-us/contact-us.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="links">
+          <h4>More</h4>
+          <ul>
+            <li><a href="../about-us/about-us.html">About Us</a></li>
+            <li><a href="../our-team/our-team.html">Our Team</a></li>
+            <li><a href="../testimonials/testimonials.html">Testimonies</a></li>
+            <li><a href="../Faq/Faq.html">FAQs</a></li>
+          </ul>
+        </div>
+        <div class="links">
+          <h4>Services</h4>
+          <ul>
+            <li>
+              <a href="../verify-product/verify-product.html">Verify Product</a>
+            </li>
+            <li>
+              <a href="../report-a-product/report-a-product.html"
+                >Report Product</a
+              >
+            </li>
+            <li><a href="../awareness/awareness.html">Awareness</a></li>
+            <li><a href="../what-we-do/what-we-do.html">What we Do</a></li>
+          </ul>
+        </div>
+        <!--Newsletter -->
+        <div class="newsletter">
+          <p>
+            Subscribe to our <br />
+            newsletter
+          </p>
+          <div class="input-container">
+            <input type="email" placeholder="Email address" />
+            <button class="btn">
+              <svg viewBox="0 0 24 24">
+                <path d="M9 18l6-6-6-6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="legal">
+          <a href=".terms/condition.html">Terms & Conditions</a>
+          <a href=".privacy-policy/privacy-policy.html">Privacy Policy</a>
+        </div>
+        <div class="socials">
+          <a
+            href="https://web.facebook.com/login.php/?_rdc=1&_rdr#"
+            target="_blank"
+            ><i class="fab fa-facebook-f fa-xl"></i
+          ></a>
+          <a href="https://www.x.com/" target="_blank"
+            ><i class="fab fa-twitter fa-xl"></i
+          ></a>
+          <a href="https://www.instagram.com/" target="_blank"
+            ><i class="fab fa-instagram fa-xl"></i
+          ></a>
+        </div>
+      </div>
+      <!-- Bottom Section -->
+      <div class="copyright">
+        <p>&copy; 2025 MedCheck. All Rights Reserved.</p>
+      </div>
+    </footer>
+    <script>
+      var checkList = document.getElementById("list1");
+      checkList.getElementsByClassName("anchor")[0].onclick = function (evt) {
+        if (checkList.classList.contains("visible"))
+          checkList.classList.remove("visible");
+        else checkList.classList.add("visible");
+      };
+    </script>
+    <script src="report-a-product.js"></script>
+  </body>
+</html>

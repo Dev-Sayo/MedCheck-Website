@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="initial-scale=1, width=device-width" />
+    <title>Awareness | MedCheck</title>
+    <link rel="stylesheet" href="awareness.css" />
+    <link rel="icon" href="../images/logo.svg" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo-parent" id="frameContainer">
+        <img class="logo-icon" alt="" src="../images/logo.svg" />
+        <a href="../homepage/homepage.html" class="medcheck">Medcheck</a>
+      </div>
+      <nav>
+        <button class="nav-btn">
+          <a href="../homepage/homepage.html">Home</a>
+        </button>
+        <div class="service-dropdown">
+          <button class="nav-btn">Our Services</button>
+          <div class="service-content">
+            <a href="../verify-product/verify-product.html">Verify Product</a>
+            <a href="../report-a-product/report-a-product.html"
+              >Report Product</a
+            >
+            <a href="../awareness/awareness.html">Awareness</a>
+          </div>
+        </div>
+        <div class="more-dropdown">
+          <button class="nav-btn">More</button>
+          <div class="more-content">
+            <a href="../testimonials/testimonials.html">Testimonies</a>
+            <a href="../our-team/our-team.html">Our Teams</a>
+            <a href="../Faq/Faq.html">FAQS</a>
+            <a href="../history/history.html" class="offline">History</a>
+            <a href="../about-us/about-us.html">About US</a>
+            <a href="../contact-us/contact-us.html">Contact Us</a>
+          </div>
+        </div>
+      </nav>
+      <div class="nav2">
+        <!-- bell icon -->
+        <div class="dropdown offline2" id="dropdown">
+          <img
+            id="dropbell"
+            class="group-child-1"
+            alt=""
+            src="../images/notification-2-fill.svg"
+          />
+          <img src="../images/Ellipse 8.svg" alt="" />
+          <!-- <div class="notification">
+            <div class="item">
+              <img src="../images/dropdown-image.svg" alt="profile" />
+              <div class="info">
+                <h5>Miss Jennifer <a href="#">View</a></h5>
+                <p>Fake product everywhere</p>
+                <span>20m ago</span>
+              </div>
+            </div>
+            <div class="item">
+              <img src="../images/dropdown-image.svg" alt="profile" />
+              <div class="info">
+                <h5>Miss Jennifer <a href="#">View</a></h5>
+                <p>Fake product everywhere</p>
+                <span>20m ago</span>
+              </div>
+            </div>
+            <div class="item">
+              <img src="../images/dropdown-image.svg" alt="profile" />
+              <div class="info">
+                <h5>Miss Jennifer <a href="#">View</a></h5>
+                <p>Fake product everywhere</p>
+                <span>20m ago</span>
+              </div>
+            </div>
+            <div class="item">
+              <img src="../images/dropdown-image.svg" alt="profile" />
+              <div class="info">
+                <h5>Miss Jennifer <a href="#">View</a></h5>
+                <p>Fake product everywhere</p>
+                <span>20m ago</span>
+              </div>
+            </div>
+            <div class="item">
+              <img src="../images/dropdown-image.svg" alt="profile" />
+              <div class="info">
+                <h5>Miss Jennifer <a href="#">View</a></h5>
+                <p>Fake product everywhere</p>
+                <span>20m ago</span>
+              </div>
+            </div>
+          </div> -->
+        </div>
+        <img
+          id="profilePic"
+          class="group-item offline2"
+          src="../images/Ellipse 1.svg"
+          alt=""
+        />
+        <div class="dropdown-2 offline2>
+        <img
+          class="group-inner"
+          alt=""
+          src="../images/expand-up-down-line.svg"
+          id="frameIcon1"
+        />
+        <div class="dropdown-content">
+          <div class="link offline">
+            <a href="../user-profile/user-profile.html">Profile</a>
+          </div>
+          <div class="link offline">
+            <a href="../history/history.html">History</a>
+          </div>
+          <div class="link ofline">
+            <a href="../signin/signin.html" class="logloglog">Logout</a>
+          </div>
+        </div>
+      </div>
+      <div class="menu-container">
+        <button class="dropdown-toggler" id="dropdown-toggler">
+          <img src="../images/menu-line.svg" alt="" />
+        </button>
+        <div class="list-item-container" id="myDropdown">
+          <a href="../verify-product/verify-product.html">Verify Product</a>
+
+          <a href="../report-a-product/report-a-product.html">Report Product</a>
+          <a href="../awareness/awareness.html">Awareness</a>
+          <a class="service" href="../profile/profile.html">Profile</a>
+
+          <a class="service" href="../history/history.html">History</a>
+          <a href="../community-gist/community-gist.html">Community</a>
+          <a href="../testimonials/testimonials.html">Testimonies</a>
+          <a href="../our-team/our-team.html">Our Team</a>
+
+          <a class="service" href="../about-us/about-us.html">About Us</a>
+          <a href="../contact-us/contact-us.html">Contact Us</a>
+          <a class="logloglog" href="../signin/signin.html">Logout</a>
+        </div>
+      </div>
+    </header>
+    <main>
+      <div class="container">
+        <!-- Awareness Page -->
+        <div class="awareness-page-child">
+          <div class="slide">
+            <div class="awareness-parent-1 one">
+              <img alt="" src="../images/cream.png" />
+              <div class="awareness-parent">
+                <h2 class="awareness">Awareness</h2>
+                <div class="that-cream-that">
+                  That Cream, That Drink, That Pill — Could Be Fake
+                </div>
+                <div class="verify">
+                  Verify any product instantly with MedCheck. Your health is
+                  worth it.
+                </div>
+              </div>
+            </div>
+            <div class="awareness-parent-1 two">
+              <img alt="" src="../images/drink.png" />
+              <div class="awareness-parent">
+                <h2 class="awareness">Awareness</h2>
+                <div class="that-cream-that">Don't Guess What You Swallow</div>
+                <div class="verify">
+                  Always scan before you buy. Counterfeit drugs kill — MedCheck
+                  keeps you safe
+                </div>
+              </div>
+            </div>
+            <div class="awareness-parent-1 three">
+              <img alt="" src="../images/Medicure.png" />
+              <div class="awareness-parent">
+                <h2 class="awareness">Awareness</h2>
+                <div class="that-cream-that">Fake Drugs Are Everywhere</div>
+                <div class="verify">
+                  Protect Yourself and your family. Use MedCheck to check NAFDAC
+                  numbers and report suspicious drugs.
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="in-todays-market-the-circula-parent">
+            <div class="in-todays-market-container">
+              <p class="welcome">Welcome</p>
+              <p class="police">
+                In today's market, the circulation of counterfeit products
+                especially in the health and beauty industries has become an
+                alarming problem.
+              </p>
+              <p class="police">
+                From expired medications to fake cosmetics, these products pose
+                serious risks to consumer health and safety.
+              </p>
+            </div>
+          </div>
+          <div class="recently-added-products-parent">
+            <div class="frame-parent7">
+              <p class="recently-added-products">Recently Added Products</p>
+              <div class="frame-parent7">
+                <div id="recentPro"></div>
+              </div>
+            </div>
+
+            <div class="frame-parent7">
+              <p class="recently-added-products">Approved Products</p>
+              <div class="frame-parent7">
+                <div id="approvedPro"></div>
+              </div>
+            </div>
+
+            <div class="frame-parent7">
+              <p class="harmful-fake">
+                Harmful, Fake, Unregistered, Unsafe Products
+              </p>
+              <div class="frame-parent7">
+                <div id="fakePro"></div>
+              </div>
+            </div>
+
+            <div class="view-all-product">
+              <a href="../all-fake-products/fake-products.html"
+                >View all product listed</a
+              >
+              <i class="fa-solid fa-arrow-right" style="color: #00c503"></i>
+            </div>
+
+            <!-- <div class="view-all-product" id="viewAllProduct"></div> -->
+            <!-- </div> -->
+            <!-- Latest News -->
+            <article>
+              <h3>Latest News & Alerts</h3>
+              <div class="latest">
+                <div class="products">
+                  <input type="checkbox" name="" id="toggle" />
+                  <label for="toggle" class="informed"
+                    >How to Spot Fake Drugs & Products<i
+                      class="fa-solid fa-chevron-down fa-xs"
+                      style="color: #000000"
+                    ></i
+                  ></label>
+                  <div class="faq-dropdown">
+                    <p>
+                      Knowing what to look for can protect you and your loved
+                      ones. Here are simple ways to spot counterfeit or harmful
+                      items before you buy:
+                    </p>
+                    <div>
+                      <p>✅Check the Packaging</p>
+                      <p>
+                        Misspelled words, blurry text, or unusual fonts can
+                        indicate a fake.
+                      </p>
+                    </div>
+                    <p>Compare with a known original product.</p>
+                    <p>
+                      Missing NAFDAC registration or expiry date? That's a red
+                      flag.
+                    </p>
+                    <div>
+                      <p>✅Scan for NAFDAC Number</p>
+                      <p>
+                        Every regulated drug or consumable inNigeria must have a
+                        NAFDAC number.
+                      </p>
+                    </div>
+                    <p>
+                      Use MedCheck to instantly confirm the number's
+                      authenticity.
+                    </p>
+                    <div>
+                      <p>✅Verify Expiry Date</p>
+                      <p>
+                        Expired products can be relabeled _ always cross-check
+                        the expiry and batch number via MedCheck
+                      </p>
+                    </div>
+                    <div>
+                      <p>✅Suspicious Price</p>
+                      <p>
+                        If it's too cheap to be true, it probably is.
+                        Counterfeits are often sold at unusually low prices.
+                      </p>
+                    </div>
+                    <div>
+                      <p>✅Check Source</p>
+                      <p>
+                        Avoid buying from unlicensed roadside vendors or
+                        unverified online shops
+                      </p>
+                    </div>
+                  </div>
+                </div>
+                <div class="products">
+                  <input type="checkbox" name="" id="toggle-i" />
+                  <label for="toggle-i" class="informed"
+                    >Stay informed with real-time safety alerts, products...
+                    <i
+                      class="fa-solid fa-chevron-down fa-xs"
+                      style="color: #000000"
+                    ></i
+                  ></label>
+                  <div class="faq-dropdown">
+                    <p>🚨 Recent product Recall</p>
+                    <p>Date: July 12, 2025</p>
+                    <span>Product: "painaaway Forte Tablets"</span>
+                    <p>
+                      Reason: Recallled by NAFDAC due to contanmination risk.
+                      Avoid using Batch #PF2023A.
+                    </p>
+                    <p>Action: Return to pharmacy or report on MedCheck</p>
+                  </div>
+                </div>
+
+                <div class="products">
+                  <input type="checkbox" name="" id="toggle-ii" />
+                  <label for="toggle-ii" class="informed"
+                    >Safety Tip of the Week
+                    <i
+                      class="fa-solid fa-chevron-down fa-xs"
+                      style="color: #000000"
+                    ></i
+                  ></label>
+                  <div class="faq-dropdown">
+                    <p>
+                      Always inspect seals and tamper-proof labels. A broken
+                      seal = a broken trust
+                    </p>
+                  </div>
+                </div>
+                <div class="products">
+                  <input type="checkbox" name="" id="toggle-iii" />
+                  <label for="toggle-iii" class="informed"
+                    >Fake Baby Formula Ring Busted in Lagos
+                    <i
+                      class="fa-solid fa-chevron-down fa-xs"
+                      style="color: #000000"
+                    ></i
+                  ></label>
+                  <div class="faq-dropdown">
+                    <p>
+                      Authorities interception 5,000 units of counterfeits baby
+                      formula with no nutritional value. Always verify with
+                      MedCheck before purchase.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <h2>Verified Stores and Locations</h2>
+              <br /><br />
+              <section class="table">
+                <div class="pharmacy-name-parent">
+                  <p class="pharmacy-name">Pharmacy Name</p>
+                  <p class="location">Location</p>
+                </div>
+                <div class="group-parent-1">
+                  <div class="alpha-pharmacy-stores-limite-parent">
+                    <div class="alpha-pharmacy">
+                      Alpha Pharmacy & Stores Limited
+                    </div>
+                    <div class="ikeja-lagos">Ikeja, Lagos</div>
+                  </div>
+                  <div class="cmargs-pharmacy-wellmart-parent">
+                    <div class="alpha-pharmacy">CMargs Pharmacy & Wellmart</div>
+                    <div class="ikeja-lagos">Lokogoma, Abuja</div>
+                  </div>
+                  <div class="medplus-pharmacy-chain-parent">
+                    <div class="alpha-pharmacy">Medplus Pharmacy (chain)</div>
+                    <div class="ikeja-lagos">
+                      Herbert Macaulay Way, Yaba, Lagos
+                    </div>
+                  </div>
+                  <div class="help-pharmacy-lagos-parent">
+                    <div class="alpha-pharmacy">Help Pharmacy Lagos</div>
+                    <div class="ikeja-lagos">Ago Palace Way, Okota, Lagos</div>
+                  </div>
+                  <div class="medplus-pharmacy-the-palms-parent">
+                    <div class="alpha-pharmacy">
+                      Medplus Pharmacy – The Palms, Lekki
+                    </div>
+                    <div class="ikeja-lagos">Lekki, Lagos</div>
+                  </div>
+                  <div class="naza-pharmacy-life-link-ot-parent">
+                    <div class="alpha-pharmacy">
+                      Naza Pharmacy / Life Link / others
+                    </div>
+                    <div class="ikeja-lagos">Gwagwalada, Abuja</div>
+                  </div>
+                  <div class="skylark-pharmacy-parent">
+                    <div class="alpha-pharmacy">Skylark Pharmacy</div>
+                    <div class="ikeja-lagos">Wuse, Abuja</div>
+                  </div>
+                </div>
+              </section>
+            </article>
+          </div>
+        </div>
+        <!-- Community Gist -->
+        <div class="post-1-parent">
+          <p class="community-gist">Community Gist</p>
+          <div class="group-parent">
+            <div class="ellipse-parent">
+              <img class="group-child" alt="" src="../images/small-man.svg" />
+              <div class="mr-abiodun-parent">
+                <div class="mr-abiodun">Mr Abiodun</div>
+                <div class="lagos-nigeria">Lagos, Nigeria.</div>
+              </div>
+            </div>
+            <img class="frame-child" alt="" src="../images/plus.svg" />
+          </div>
+          <div class="post-1">
+            <div class="post-1-inner">
+              <div class="ellipse-group">
+                <img class="frame-item" alt="" src="../images/small-man.svg" />
+                <div class="frame-wrapper">
+                  <div class="mr-abiodun-group">
+                    <div class="miss-jennier">Mr Abiodun</div>
+                    <div class="h">4h</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="all-comment">
+              <div class="title">
+                <div class="police-adopt-early-container">
+                  <p class="police-adopt-early">
+                    Police adopt early warning kit for dangerous drugs.
+                  </p>
+                  <p class="police-adopt-early">&nbsp;</p>
+                  <p class="police-adopt-early">
+                    Devon and Cornwall Police use handheld devices to detect
+                    dangerous synthetic drugs in real time.
+                  </p>
+                </div>
+              </div>
+              <img
+                class="picvidoe-icon"
+                alt=""
+                src="../images/synthetic-drug-1.png"
+              />
+              <div class="views-bar">
+                <div class="comments-parent">
+                  <div class="comments">320 comments</div>
+                  <div class="comments">95.5k views</div>
+                </div>
+                <div class="k-parent">
+                  <div class="k">1.1k</div>
+                  <div class="component-3">
+                    <img
+                      class="clip-path-group"
+                      alt=""
+                      src="../images/like.svg"
+                    />
+                  </div>
+                </div>
+              </div>
+              <div class="comments1">
+                <div class="comment-cards">
+                  <img
+                    class="comment-cards-child"
+                    alt=""
+                    src="../images/jenny.svg"
+                  />
+                  <div class="frame-group">
+                    <div class="miss-jennifer-wrapper">
+                      <div class="miss-jennifer">Miss Jennifer</div>
+                    </div>
+                    <div class="i-have-same-experience-too-it-wrapper">
+                      <div class="i-have-same">
+                        I have same experience too, it very harmful to the body.
+                        people should stop buying it.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="comment-cards">
+                  <img
+                    class="comment-cards-child"
+                    alt=""
+                    src="../images/small-woman.svg"
+                  />
+                  <div class="frame-container">
+                    <div class="miss-jennifer-wrapper">
+                      <div class="miss-jennifer">Miss Fortune</div>
+                    </div>
+                    <div class="i-experienced-something-simila-wrapper">
+                      <div class="i-experienced-something">
+                        I experienced something similar and it's quite harmful
+                        to one's body. Individuals should cease buying it.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="comment-cards">
+                  <img
+                    class="comment-cards-child"
+                    alt=""
+                    src="../images/small-man.svg"
+                  />
+                  <div class="frame-div">
+                    <div class="miss-jennifer-wrapper">
+                      <div class="miss-jennifer">Abidoun Adegbola</div>
+                    </div>
+                    <div class="my-experience-is-similar-its-wrapper">
+                      <div class="i-experienced-something">
+                        My experience is similar, it's really detrimental to the
+                        body. everyone must stop buying it.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="l1-parent">
+              <div class="write-comments">
+                <input
+                  name="comment"
+                  id="comment"
+                  placeholder="I Write comments..."
+                />
+                <label for="comment"
+                  ><img src="../images/send.svg" alt="send"
+                /></label>
+              </div>
+            </div>
+          </div>
+          <div class="post-2">
+            <div class="post-1-inner">
+              <div class="ellipse-group">
+                <img
+                  class="frame-item"
+                  alt=""
+                  src="../images/small-woman.svg"
+                />
+                <div class="frame-wrapper">
+                  <div class="mr-abiodun-group">
+                    <div class="miss-jennier">Miss Fortune</div>
+                    <div class="h">4h</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="all-comment">
+              <div class="title">
+                <div class="police-adopt-early-container">
+                  <p class="police-adopt-early">
+                    Police adopt early warning kit for dangerous drugs
+                  </p>
+                  <p class="police-adopt-early">&nbsp;</p>
+                  <p class="police-adopt-early">
+                    Devon and Cornwall Police use handheld devices to detect
+                    dangerous synthetic drugs in real time.
+                  </p>
+                </div>
+              </div>
+              <img class="picvidoe-icon" alt="" src="../images/vidoe-1.png" />
+              <div class="views-bar">
+                <div class="comments-parent">
+                  <div class="comments">320 comments</div>
+                  <div class="comments">95.5k views</div>
+                </div>
+                <div class="k-parent">
+                  <div class="k">1.1k</div>
+                  <div class="component-3">
+                    <img
+                      class="clip-path-group"
+                      alt=""
+                      src="../images/like.svg"
+                    />
+                  </div>
+                </div>
+              </div>
+              <div class="comments1">
+                <div class="comment-cards">
+                  <img
+                    class="comment-cards-child"
+                    alt=""
+                    src="../images/jenny.svg"
+                  />
+                  <div class="frame-group">
+                    <div class="miss-jennifer-wrapper">
+                      <div class="miss-jennifer">Miss Jennifer</div>
+                    </div>
+                    <div class="i-have-same-experience-too-it-wrapper">
+                      <div class="i-have-same">
+                        I have same experience too, it very harmful to the body.
+                        people should stop buying it.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="comment-cards">
+                  <img
+                    class="comment-cards-child"
+                    alt=""
+                    src="../images/small-woman.svg"
+                  />
+                  <div class="frame-container">
+                    <div class="miss-jennifer-wrapper">
+                      <div class="miss-jennifer">Miss Fortune</div>
+                    </div>
+                    <div class="i-experienced-something-simila-wrapper">
+                      <div class="i-experienced-something">
+                        I experienced something similar and it's quite harmful
+                        to one's body. Individuals should cease buying it.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="comment-cards">
+                  <img
+                    class="comment-cards-child"
+                    alt=""
+                    src="../images/small-man.svg"
+                  />
+                  <div class="frame-div">
+                    <div class="miss-jennifer-wrapper">
+                      <div class="miss-jennifer">Abidoun Adegbola</div>
+                    </div>
+                    <div class="my-experience-is-similar-its-wrapper">
+                      <div class="i-experienced-something">
+                        My experience is similar, it's really detrimental to the
+                        body. everyone must stop buying it.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="l1-parent">
+              <div class="write-comments">
+                <input
+                  type="text"
+                  name="comment"
+                  id="comment"
+                  placeholder="I Write comments..."
+                />
+                <label for="comment">
+                  <img
+                    class="vuesaxlinearsend-icon"
+                    alt=""
+                    src="../images/send.svg"
+                /></label>
+              </div>
+            </div>
+          </div>
+          <div class="post-2">
+            <div class="post-1-inner">
+              <div class="ellipse-group">
+                <img class="frame-item" alt="" src="../images/jennier.svg" />
+                <div class="frame-wrapper">
+                  <div class="mr-abiodun-group">
+                    <div class="miss-jennier">Miss Jennier</div>
+                    <div class="h">4h</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="all-comment">
+              <div class="title">
+                <div class="police-adopt-early-container">
+                  <p class="police-adopt-early">
+                    Police adopt early warning kit for dangerous drugs
+                  </p>
+                  <p class="police-adopt-early">&nbsp;</p>
+                  <p class="police-adopt-early">
+                    Devon and Cornwall Police use handheld devices to detect
+                    dangerous synthetic drugs in real time.
+                  </p>
+                </div>
+              </div>
+              <img class="picvidoe-icon" alt="" src="../images/vidoe.png" />
+
+              <div class="views-bar">
+                <div class="comments-parent">
+                  <div class="comments">320 comments</div>
+                  <div class="comments">95.5k views</div>
+                </div>
+                <div class="k-parent">
+                  <div class="k">1.1k</div>
+                  <div class="component-3">
+                    <img
+                      class="clip-path-group"
+                      alt=""
+                      src="../images/like.svg"
+                    />
+                  </div>
+                </div>
+              </div>
+              <div class="comments1">
+                <div class="comment-cards">
+                  <img
+                    class="comment-cards-child"
+                    alt=""
+                    src="../images/jenny.svg"
+                  />
+                  <div class="frame-group">
+                    <div class="miss-jennifer-wrapper">
+                      <div class="miss-jennifer">Miss Jennifer</div>
+                    </div>
+                    <div class="i-have-same-experience-too-it-wrapper">
+                      <div class="i-have-same">
+                        I have same experience too, it very harmful to the body.
+                        people should stop buying it.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="comment-cards">
+                  <img
+                    class="comment-cards-child"
+                    alt=""
+                    src="../images/small-woman.svg"
+                  />
+                  <div class="frame-container">
+                    <div class="miss-jennifer-wrapper">
+                      <div class="miss-jennifer">Miss Fortune</div>
+                    </div>
+                    <div class="i-experienced-something-simila-wrapper">
+                      <div class="i-experienced-something">
+                        I experienced something similar and it's quite harmful
+                        to one's body. Individuals should cease buying it.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="comment-cards">
+                  <img
+                    class="comment-cards-child"
+                    alt=""
+                    src="../images/small-man.svg"
+                  />
+                  <div class="frame-div">
+                    <div class="miss-jennifer-wrapper">
+                      <div class="miss-jennifer">Abidoun Adegbola</div>
+                    </div>
+                    <div class="my-experience-is-similar-its-wrapper">
+                      <div class="i-experienced-something">
+                        My experience is similar, it's really detrimental to the
+                        body. everyone must stop buying it.
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="l1-parent">
+              <div class="write-comments">
+                <input
+                  type="text"
+                  name="comment"
+                  id="comment"
+                  placeholder="I Write comments..."
+                />
+                <label for="comment">
+                  <img
+                    class="vuesaxlinearsend-icon"
+                    alt=""
+                    src="../images/send.svg"
+                /></label>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <aside>
+      <section class="partners">
+        <h2>We work with the best partners</h2>
+        <div class="carousel">
+          <div class="group">
+            <div class="brand-card">
+              <img
+                src="../images/NAFDAC NIGERIA_id6HgPDDuO_0 1.png"
+                alt="NAFDAC"
+              />
+            </div>
+            <div class="brand-card">
+              <img src="../images/Nestle Logo.png" alt="nestle" />
+            </div>
+            <div class="brand-card">
+              <img src="../images/Milo Logo.png" alt="milo" />
+            </div>
+            <div class="brand-card">
+              <img src="../images/Farmcrowdy Logo.png" alt="" />
+            </div>
+            <div class="brand-card">
+              <img src="../images/Dano Milk Logo.png" alt="" />
+            </div>
+            <div class="brand-card">
+              <img src="../images/Arla Food Inc. Logo.png" alt="" />
+            </div>
+            <div class="brand-card">
+              <img src="../images/Health Assur Ltd Logo.png" alt="" />
+            </div>
+            <div class="brand-card">
+              <img
+                src="../images/NAFDAC NIGERIA_id6HgPDDuO_0 1.png"
+                alt="Wilson"
+              />
+            </div>
+            <div class="brand-card">
+              <img src="../images/Dano Milk Logo.png" alt="" />
+            </div>
+            <div class="brand-card">
+              <img class="nb" src="../images/NB.png" alt="NB" />
+            </div>
+          </div>
+          <div aria-hidden class="group">
+            <div class="brand-card">
+              <img
+                src="../images/NAFDAC NIGERIA_id6HgPDDuO_0 1.png"
+                alt="NAFDAC"
+              />
+            </div>
+            <div class="brand-card">
+              <img src="../images/Nestle Logo.png" alt="nestle" />
+            </div>
+            <div class="brand-card">
+              <img src="../images/Milo Logo.png" alt="milo" />
+            </div>
+            <div class="brand-card">
+              <img src="../images/Farmcrowdy Logo.png" alt="" />
+            </div>
+            <div class="brand-card">
+              <img src="../images/Dano Milk Logo.png" alt="" />
+            </div>
+            <div class="brand-card">
+              <img src="../images/Arla Food Inc. Logo.png" alt="" />
+            </div>
+            <div class="brand-card">
+              <img src="../images/Health Assur Ltd Logo.png" alt="" />
+            </div>
+            <div class="brand-card">
+              <img
+                src="../images/NAFDAC NIGERIA_id6HgPDDuO_0 1.png"
+                alt="Wilson"
+              />
+            </div>
+            <div class="brand-card">
+              <img src="../images/Dano Milk Logo.png" alt="" />
+            </div>
+            <div class="brand-card">
+              <img class="nb" src="../images/NB.png" alt="NB" />
+            </div>
+          </div>
+        </div>
+      </section>
+    </aside>
+    <!-- ===== Footer Section ===== -->
+    <footer class="footer">
+      <!-- Logo -->
+      <div class="logo">
+        <img src="../images/logo.svg" alt="Medcheck logo" />
+        <a href="../homepage/homepage.html">Medcheck</a>
+      </div>
+      <hr class="divider" />
+      <!-- Footer Links -->
+      <div class="footer-links">
+        <!-- Services -->
+        <div class="links footer-services">
+          <h4>Services</h4>
+          <ul>
+            <li>
+              <a href="../verify-product/verify-product.html">Verify Product</a>
+            </li>
+            <li>
+              <a href="../report-a-product/report-a-product.html"
+                >Report Product</a
+              >
+            </li>
+            <li><a href="../awareness/awareness.html">Awareness</a></li>
+            <li><a href="../what-we-do/what-we-do.html">What we Do</a></li>
+          </ul>
+        </div>
+        <!-- More -->
+        <div class="links footer-more">
+          <h4>More</h4>
+          <ul>
+            <li><a href="../about-us/about-us.html">About Us</a></li>
+            <li><a href="../our-team/our-team.html">Our Team</a></li>
+            <li>
+              <a href="../testimonials/testimonials.html">Testimonials</a>
+            </li>
+            <li><a href="../Faq/Faq.html">FAQs</a></li>
+          </ul>
+        </div>
+        <!-- Help -->
+        <div class="links footer-help">
+          <h4>Help</h4>
+          <ul>
+            <li><a href="../contact-us/contact-us.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="newsletter">
+          <p>Subscribe to our</p>
+          <p>Newsletter</p>
+          <div class="input-container">
+            <input type="email" placeholder="Email address" />
+            <button class="btn">
+              <svg viewBox="0 0 24 24">
+                <path d="M9 18l6-6-6-6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- Footer Bottom (legal + socials) -->
+      <div class="footer-bottom">
+        <div class="socials">
+          <a href="https://www.facebook.com/"
+            ><i class="fab fa-facebook-f fa-xl"></i
+          ></a>
+          <a href="https://www.x.com/"><i class="fab fa-twitter fa-xl"></i></a>
+          <a href="https://www.instagram.com/"
+            ><i class="fab fa-instagram fa-xl"></i
+          ></a>
+        </div>
+        <div class="legal">
+          <a href="#">Terms & Conditions</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
+      <!-- Copyright -->
+      <div class="copyright">
+        <p>&copy; 2025 MedCheck. All Rights Reserved.</p>
+      </div>
+    </footer>
+    <!-- <script>
+      const buttons = document.querySelectorAll(".dropdown-btn");
+
+      buttons.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const content = btn.nextElementSibling;
+
+          if (content.style.display === "block") {
+            content.style.display = "none";
+            btn.classList.remove("open");
+          } else {
+            content.style.display = "block";
+            btn.classList.add("open");
+          }
+        });
+      });
+    </script> -->
+    <script src="../awareness/awareness-menu.js"></script>
+    <!-- <script src="awareness.js"></script> -->
+  </body>
+</html>

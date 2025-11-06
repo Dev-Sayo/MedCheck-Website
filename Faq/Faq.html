@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../Faq/Faq.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="icon" href="../images/logo.svg" />
+    <title>FAQS - MedCHeck</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo-parent" id="frameContainer">
+        <img class="logo-icon" alt="" src="../images/logo-1.svg" />
+        <a href="../homepage/homepage.html">Medcheck</a>
+      </div>
+      <nav>
+        <button class="nav-btn"><a href="../index.html">Home</a></button>
+        <div class="service-dropdown">
+          <button class="nav-btn">Our Services</button>
+          <div class="service-content">
+            <a href="../verify-product/verify-product.html">Verify Product</a>
+            <a href="../report-a-product/report-a-product.html"
+              >Report Product</a
+            >
+            <a href="../awareness/awareness.html">Awareness</a>
+          </div>
+        </div>
+        <div class="more-dropdown">
+          <button class="nav-btn">More</button>
+          <div class="more-content">
+            <a href="../testimonials/testimonials.html">Testimonies</a>
+            <a href="../our-team/our-team.html">Our Teams</a>
+            <a href="../Faq/Faq.html">FAQS</a>
+            <a href="../history/history.html" class="offline">History</a>
+            <a href="../about-us/about-us.html">About US</a>
+            <a href="../contact-us/contact-us.html">Contact Us</a>
+          </div>
+        </div>
+      </nav>
+      <div class="nav2">
+        <!-- bell icon -->
+        <div class="dropdown offline2" id="dropdown">
+          <img
+            class="group-child"
+            alt=""
+            src="../images/notification-2-fill.svg"
+            id="dropbell"
+          />
+          <img src="../images/Ellipse 8.svg" alt="" />
+        </div>
+        <img
+          class="group-item offline2"
+          src="../images/Ellipse 1.svg"
+          alt=""
+          id="profilePic"
+        />
+        <div class="dropdown-2 offline2">
+          <img
+            class="group-inner"
+            alt=""
+            src="../images/expand-up-down-line.svg"
+            id="frameIcon1"
+          />
+          <div class="dropdown-content-1">
+            <div class="link">
+              <a href="../user-profile/user-profile.html">Profile</a>
+            </div>
+            <div class="link">
+              <a href="../history/history.html">History</a>
+            </div>
+            <div class="link">
+              <a href="../signin/signin.html" class="logloglog">Logout</a>
+            </div>
+          </div>
+        </div>
+        <div class="hamburger">
+          <button class="dropdownbtn">
+            <img src="../images/menu-line.svg" alt="" />
+          </button>
+          <div id="myDropdown" class="dropdown-content">
+            <ul>
+              <li class="menu">
+                <a class="service" href="../verify-product/verify-product.html"
+                  >Verify Product</a
+                >
+              </li>
+              <li class="menu">
+                <a
+                  class="service"
+                  href="../report-a-product/report-a-product.html"
+                  >Report Product</a
+                >
+              </li>
+              <li class="menu">
+                <a class="service" href="../awareness/awareness.html"
+                  >Awareness</a
+                >
+              </li>
+              <li class="menu">
+                <a class="service offline" href="../user-profile/user-profile.html"
+                  >Profile</a
+                >
+              </li>
+              <li class="menu"><a class="service offline" href="#">History</a></li>
+              <li class="menu">
+                <a class="service" href="../community-gist/community-gist.html"
+                  >Community</a
+                >
+              </li>
+              <li class="menu">
+                <a class="service" href="../testimonials/testimonials.html"
+                  >Testimonies</a
+                >
+              </li>
+              <li class="menu">
+                <a class="service" href="../our-team/our-team.html">Our Team</a>
+              </li>
+              <li class="menu">
+                <a class="service" href="../about-us/about-us.html">About Us</a>
+              </li>
+              <li class="menu">
+                <a class="service" href="../contact-us/contact-us.html"
+                  >Contact Us</a
+                >
+              </li>
+              <li class="menu">
+                <a class="service logloglog offline" href="../index.html">Logout</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div class="faqs">
+      <section>
+        <div class="pics">
+          <img src="../images/faq-image.png" alt="" />
+        </div>
+        <div class="content">
+          <h3>
+            <i class="fa-solid fa-question big-question"></i>&nbsp; Frequently
+            Asked Questions (FAQS)
+          </h3>
+          <div class="medcheck">
+            <input type="checkbox" name="" id="toggle" />
+            <label class="question" for="toggle"
+              >What is MedCheck &#63;
+              <span><i class="fa-solid fa-chevron-down"></i></span
+            ></label>
+            <div class="arrowdown">
+              <p>
+                MedCheck is a mobile and web-based platform that allows you to
+                verify the authencity of drugs,food,drinks and cosmetic products
+                using a barcode scan or NAFDAC number
+              </p>
+            </div>
+          </div>
+          <div class="medcheck">
+            <input type="checkbox" name="" id="toggle-i" />
+            <label class="question" for="toggle-i"
+              >How does MedCheck verify a product&#63;
+              <span><i class="fa-solid fa-chevron-down"></i></span
+            ></label>
+
+            <div class="arrowdown">
+              <p>
+                MedCheck connects to official product databases(e.g NAFDAC) and
+                uses batch information to check i a product is
+                registered,authentic,expired or flagged as unsafe.
+              </p>
+            </div>
+          </div>
+          <div class="medcheck">
+            <input type="checkbox" name="" id="toggle-ii" />
+            <label class="question" for="toggle-ii"
+              >Do i need to register before using MedCheck&#63;
+              <span><i class="fa-solid fa-chevron-down"></i></span
+            ></label>
+            <div class="arrowdown">
+              <p>
+                NO. You can verify products without an accont.However,Creating
+                an account lets you save your history,report suspicious item and
+                receive customs alerts.
+              </p>
+            </div>
+          </div>
+          <div class="medcheck">
+            <input type="checkbox" name="" id="toggle-iii" />
+            <label class="question" for="toggle-iii"
+              >Can I use MedCheck without internet access&#63;
+              <span><i class="fa-solid fa-chevron-down"></i></span
+            ></label>
+            <div class="arrowdown">
+              <p>
+                Some features(like scanning or manual input) may work offline
+                but verification requires an internet connection to check the
+                central database in real time.
+              </p>
+            </div>
+          </div>
+          <div class="medcheck">
+            <input type="checkbox" name="" id="toggle-iv" />
+            <label class="question" for="toggle-iv"
+              >What types of products can i check&#63;
+              <span><i class="fa-solid fa-chevron-down"></i></span
+            ></label>
+            <div class="arrowdown">
+              <div class="med">
+                <ul>
+                  <li>Drugs &amp; Medication</li>
+                  <li>Packaged foods and drinks</li>
+                  <li>Cosmetic &amp; skincare products</li>
+                  <li>Supplements and herbal remedies</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="medcheck">
+            <input type="checkbox" name="" id="toggle-v" />
+            <label class="question" for="toggle-v"
+              >How do I report a fake product or seller&#63;
+              <span><i class="fa-solid fa-chevron-down"></i></span
+            ></label>
+            <div class="arrowdown">
+              <p>
+                On the app, use the "Report" button after scanning or searching
+                a product.You can also include the store name,location and photo
+                evidence if available
+              </p>
+            </div>
+          </div>
+          <div class="medcheck">
+            <input type="checkbox" name="" id="toggle-vi" />
+            <label class="question" for="toggle-vi"
+              >Is MedCheck approved by NAFDAC or other health bodies&#63;
+              <span><i class="fa-solid fa-chevron-down a-rrow"></i></span
+            ></label>
+            <div class="arrowdown">
+              <p>
+                MedCheck is built to work in alignment with regulatory bodies
+                like NAFDAC. We continously collaborate with public health
+                stakeholders to ensure data accuracy and legal compliance.
+              </p>
+            </div>
+          </div>
+          <div class="medcheck">
+            <input type="checkbox" name="" id="toggle-vii" />
+            <label class="question" for="toggle-vii"
+              >Can MedCheck help pharmacies or store too&#63;
+              <span><i class="fa-solid fa-chevron-down"></i></span
+            ></label>
+            <div class="arrowdown">
+              <p>
+                Absolutely! Retailers and pharmacists can use MedCheck to verify
+                inventory,avoid stocking fake goods and gain consumer trust
+                through verified transparency.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <article>
+        <p>
+          Together,we can end <br />
+          counterfeit crimes.<br />
+          Be part of the movement
+        </p>
+        <button type="submit">
+          <a href="./verify-profuct.html">Verify with MedCheck</a>
+        </button>
+      </article>
+    </div>
+    <!-- ===== Footer Section ===== -->
+    <footer class="footer">
+      <!-- Logo -->
+      <div class="logo">
+        <img src="../images/logo.svg" alt="Medcheck logo" />
+        <a href="../homepage/homepage.html">Medcheck</a>
+      </div>
+      <hr class="divider" />
+      <!-- Footer Links -->
+      <div class="footer-links">
+        <!-- Services -->
+        <div class="links footer-services">
+          <h4>Services</h4>
+          <ul>
+            <li>
+              <a href="../verify-product/verify-product.html">Verify Product</a>
+            </li>
+            <li>
+              <a href="../report-a-product/report-a-product.html"
+                >Report Product</a
+              >
+            </li>
+            <li><a href="../awareness/awareness.html">Awareness</a></li>
+            <li><a href="../what-we-do/what-we-do.html">What we Do</a></li>
+          </ul>
+        </div>
+        <!-- More -->
+        <div class="links footer-more">
+          <h4>More</h4>
+          <ul>
+            <li><a href="../about-us/about-us.html">About Us</a></li>
+            <li><a href="../our-team/our-team.html">Our Team</a></li>
+            <li>
+              <a href="../testimonials/testimonials.html">Testimonials</a>
+            </li>
+            <li><a href="../Faq/Faq.html">FAQs</a></li>
+          </ul>
+        </div>
+        <!-- Help -->
+        <div class="links footer-help">
+          <h4>Help</h4>
+          <ul>
+            <li><a href="../contact-us/contact-us.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="newsletter">
+          <p>Subscribe to our</p>
+          <p>Newsletter</p>
+          <div class="input-container">
+            <input type="email" placeholder="Email address" />
+            <button class="btn">
+              <svg viewBox="0 0 24 24">
+                <path d="M9 18l6-6-6-6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- Footer Bottom (legal + socials) -->
+      <div class="footer-bottom">
+        <div class="socials">
+          <a href="https://www.facebook.com/"
+            ><i class="fab fa-facebook-f fa-xl"></i
+          ></a>
+          <a href="https://www.x.com/"><i class="fab fa-twitter fa-xl"></i></a>
+          <a href="https://www.instagram.com/"
+            ><i class="fab fa-instagram fa-xl"></i
+          ></a>
+        </div>
+        <div class="legal">
+          <a href="#">Terms & Conditions</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
+      <!-- Copyright -->
+      <div class="copyright">
+        <p>&copy; 2025 MedCheck. All Rights Reserved.</p>
+      </div>
+    </footer>
+    <script src="Faq.js"></script>
+  </body>
+</html>

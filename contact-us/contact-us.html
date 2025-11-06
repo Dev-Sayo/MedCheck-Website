@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact Us - MedCheck</title>
+    <link rel="icon" href="../images/logo.svg" />
+    <link rel="stylesheet" href="contact-us.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <header class="header">
+      <div class="logo-parent" id="frameContainer">
+        <img class="logo-icon" alt="" src="../images/logo-1.svg" />
+        <a href="../homepage/homepage.html" class="medcheck">Medcheck</a>
+      </div>
+      <nav>
+        <button class="nav-btn">
+          <a href="../homepage/homepage.html">Home</a>
+        </button>
+        <div class="service-dropdown">
+          <button class="nav-btn">Our Services</button>
+          <div class="service-content">
+            <a href="../verify-product/verify-product.html">Verify Product</a>
+            <a href="../report-a-product/report-a-product.html"
+              >Report Product</a
+            >
+            <a href="../awareness/awareness.html">Awareness</a>
+          </div>
+        </div>
+        <div class="more-dropdown">
+          <button class="nav-btn">More</button>
+          <div class="more-content">
+            <a href="../testimonials/testimonials.html">Testimonies</a>
+            <a href="../our-team/our-team.html">Our Teams</a>
+            <a href="../Faq/Faq.html">FAQS</a>
+            <a href="../history/history.html" class="offline">History</a>
+            <a href="../about-us/about-us.html">About US</a>
+            <a href="../contact-us/contact-us.html">Contact Us</a>
+          </div>
+        </div>
+      </nav>
+      <div class="nav2">
+        <!-- bell icon -->
+        <div class="dropdown offline2" id="dropdown">
+          <img
+            class="group-child"
+            alt=""
+            src="../images/notification-2-fill.svg"
+            id="dropbell"
+          />
+          <img src="../images/Ellipse 8.svg" alt="" />
+          <!-- <div class="notification">
+            <div class="item">
+              <img src="../images/dropdown-image.svg" alt="profile" />
+              <div class="info">
+                <h5>Miss Jennifer <a href="#">View</a></h5>
+                <p>Fake product everywhere</p>
+                <span>20m ago</span>
+              </div>
+            </div>
+            <div class="item">
+              <img src="../images/dropdown-image.svg" alt="profile" />
+              <div class="info">
+                <h5>Miss Jennifer <a href="#">View</a></h5>
+                <p>Fake product everywhere</p>
+                <span>20m ago</span>
+              </div>
+            </div>
+            <div class="item">
+              <img src="../images/dropdown-image.svg" alt="profile" />
+              <div class="info">
+                <h5>Miss Jennifer <a href="#">View</a></h5>
+                <p>Fake product everywhere</p>
+                <span>20m ago</span>
+              </div>
+            </div>
+            <div class="item">
+              <img src="../images/dropdown-image.svg" alt="profile" />
+              <div class="info">
+                <h5>Miss Jennifer <a href="#">View</a></h5>
+                <p>Fake product everywhere</p>
+                <span>20m ago</span>
+              </div>
+            </div>
+            <div class="item">
+              <img src="../images/dropdown-image.svg" alt="profile" />
+              <div class="info">
+                <h5>Miss Jennifer <a href="#">View</a></h5>
+                <p>Fake product everywhere</p>
+                <span>20m ago</span>
+              </div>
+            </div>
+          </div> -->
+        </div>
+        <img
+          class="group-item offline2"
+          src="../images/Ellipse 1.svg"
+          alt=""
+          id="profilePic"
+        />
+        <div class="dropdown-2 offline2">
+          <img
+            class="group-inner"
+            alt=""
+            src="../images/expand-up-down-line.svg"
+            id="frameIcon1"
+          />
+          <div class="dropdown-content-1">
+            <div class="link">
+              <a href="../user-profile/user-profile.html">Profile</a>
+            </div>
+            <div class="link">
+              <a href="../history/history.html">History</a>
+            </div>
+            <div class="link">
+              <a href="../index.html" class="logloglog">Logout</a>
+            </div>
+          </div>
+        </div>
+        <div class="hamburger">
+          <button class="dropdownbtn">
+            <img src="../images/menu-line.svg" alt="" />
+          </button>
+          <div id="myDropdown" class="dropdown-content">
+            <ul>
+              <li class="menu">
+                <a class="service" href="../verify-product/verify-product.html"
+                  >Verify Product</a
+                >
+              </li>
+              <li class="menu">
+                <a
+                  class="service"
+                  href="./report-a-product/report-a-product.html"
+                  >Report Product</a
+                >
+              </li>
+              <li class="menu">
+                <a class="service" href="../awareness/awareness.html"
+                  >Awareness</a
+                >
+              </li>
+              <li class="menu">
+                <a class="service offline" href="../user-profile/user-profile.html"
+                  >Profile</a
+                >
+              </li>
+              <li class="menu">
+                <a class="service offline" href="../history/history.html">History</a>
+              </li>
+              <li class="menu">
+                <a class="service" href="../community-gist/community-gist.html"
+                  >Community</a
+                >
+              </li>
+              <li class="menu">
+                <a class="service" href="index.html">Testimonies</a>
+              </li>
+              <li class="menu">
+                <a class="service" href="../our-team/our-team.html">Our Team</a>
+              </li>
+              <li class="menu">
+                <a class="service" href="../about-us/about-us.html">About Us</a>
+              </li>
+              <li class="menu">
+                <a class="service" href="../contact-us/contact-us.html"
+                  >Contact Us</a
+                >
+              </li>
+              <li class="menu">
+                <a class="service logloglog offline" href="../signin/signin.html"
+                  >Logout</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- Main Content -->
+    <main class="main-content">
+      <section class="contact-us">
+        <div class="contact-text">
+          <p>Contact Us</p>
+        </div>
+      </section>
+      <!-- Hero Section -->
+      <section class="hero-section">
+        <div class="hero-content">
+          <div class="contact-text-section">
+            <p class="hero-subtitle">We are here to help you</p>
+            <div class="hero-title-container">
+              <p class="need-solution">
+                <span class="need">Need </span>
+                <span class="solution">Solution</span>
+              </p>
+              <p class="for-your-product">for your product ?</p>
+            </div>
+            <p class="hero-description">
+              Are you looking for top-quality product for your need? reach out
+              to us.
+            </p>
+            <!-- Contact Info -->
+            <div class="contact-info">
+              <div class="contact-details">
+                <img
+                  class="mail-line-icon"
+                  alt=""
+                  src="../images/mail-line.svg"
+                />
+                <div class="support-email">
+                  <p class="email">E-mail</p>
+                  <p class="mail">support@medcheck.com</p>
+                </div>
+              </div>
+              <div class="contact-labels">
+                <img src="../images/call.svg" alt="" />
+                <div class="support-phone">
+                  <p class="phone-no">Phone Number</p>
+                  <p class="no">+ 123 456 7890</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Contact Form -->
+          <div class="contact-form-container">
+            <form
+              class="contact-form"
+              id="feedbackForm"
+              action="javascript:void(0);"
+              novalidate
+            >
+              <div class="form-group">
+                <label for="name" class="form-label">Name</label>
+                <div class="form-input">
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Your Name"
+                    required
+                  />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="email" class="form-label">Email</label>
+                <div class="form-input">
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Your Email"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="location" class="form-label">Location</label>
+                <div class="form-input">
+                  <input
+                    type="text"
+                    id="location"
+                    name="location"
+                    value="Location"
+                    placeholder="Your Location"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-group message-group">
+                <label for="message" class="form-label">Message</label>
+                <div class="form-input message-input">
+                  <textarea
+                    id="message"
+                    name="message"
+                    placeholder="Type your message"
+                    rows="6"
+                    required
+                  ></textarea>
+                </div>
+              </div>
+
+              <button type="submit" class="submit-button">Message</button>
+            </form>
+          </div>
+        </div>
+      </section>
+      <!-- Map Section -->
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d253682.63648067068!2d3.1191409800816845!3d6.5480282427902!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103b8b2ae68280c1%3A0xdc9e87a367c3d9cb!2sLagos!5e0!3m2!1sen!2sng!4v1758070885658!5m2!1sen!2sng"
+        width="100%"
+        height="519"
+        style="border: 0"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+      ></iframe>
+    </main>
+    <!-- Footer Section -->
+    <footer class="footer">
+      <!-- Logo -->
+      <div class="logo">
+        <img src="../images/logo.svg" alt="Medcheck logo" />
+        <a href="../homepage/homepage.html">Medcheck</a>
+      </div>
+      <hr class="divider" />
+      <!-- Footer Links -->
+      <div class="footer-links">
+        <!-- Services -->
+        <div class="links footer-services">
+          <h4>Services</h4>
+          <ul>
+            <li>
+              <a href="../verify-product/verify-product.html">Verify Product</a>
+            </li>
+            <li>
+              <a href="../report-a-product/report-a-product.html"
+                >Report Product</a
+              >
+            </li>
+            <li><a href="../awareness/awareness.html">Awareness</a></li>
+            <li><a href="../what-we-do/what-we-do.html">What we Do</a></li>
+          </ul>
+        </div>
+        <!-- More -->
+        <div class="links footer-more">
+          <h4>More</h4>
+          <ul>
+            <li><a href="../about-us/about-us.html">About Us</a></li>
+            <li><a href="../our-team/our-team.html">Our Team</a></li>
+            <li>
+              <a href="../testimonials/testimonials.html">Testimonials</a>
+            </li>
+            <li><a href="../Faq/Faq.html">FAQs</a></li>
+          </ul>
+        </div>
+        <!-- Help -->
+        <div class="links footer-help">
+          <h4>Help</h4>
+          <ul>
+            <li><a href="../contact-us/contact-us.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="newsletter">
+          <p>Subscribe to our</p>
+          <p>Newsletter</p>
+          <div class="input-container">
+            <input type="email" placeholder="Email address" />
+            <button class="btn">
+              <svg viewBox="0 0 24 24">
+                <path d="M9 18l6-6-6-6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- Footer Bottom (legal + socials) -->
+      <div class="footer-bottom">
+        <div class="socials">
+          <a href="https://www.facebook.com/"
+            ><i class="fab fa-facebook-f fa-xl"></i
+          ></a>
+          <a href="https://www.x.com/"><i class="fab fa-twitter fa-xl"></i></a>
+          <a href="https://www.instagram.com/"
+            ><i class="fab fa-instagram fa-xl"></i
+          ></a>
+        </div>
+        <div class="legal">
+          <a href="#">Terms & Conditions</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
+      <!-- Copyright -->
+      <div class="copyright">
+        <p>&copy; 2025 MedCheck. All Rights Reserved.</p>
+      </div>
+    </footer>
+    <script src="contact-us.js"></script>
+  </body>
+</html>

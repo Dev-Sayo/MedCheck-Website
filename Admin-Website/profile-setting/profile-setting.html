@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="initial-scale=1, width=device-width" />
+    <title>MedCheck profile Setting</title>
+    <link rel="stylesheet" href="profile-setting.css" />
+    <link rel="icon" href="../images/logo.svg" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="header">
+        <div class="logo">
+          <img src="../images/logo.svg" alt="medcheck-logo" />
+          <a href=".dashboard/dashboard.html">MedCheck</a>
+        </div>
+        <div class="header-2">
+          <!-- bell icon -->
+          <div class="dropdown" id="dropdown">
+            <img
+              class="group-child"
+              alt=""
+              src="../images/notification-2-fill (1).svg"
+              id="dropbell"
+            />
+            <img src="../images/notification-dot.svg" alt="" />
+            <!-- <div class="notification">
+            <div class="item">
+              <img src="../images/dropdown-image.svg" alt="profile" />
+              <div class="info">
+                <h5>Miss Jennifer <a href="#">View</a></h5>
+                <p>Fake product everywhere</p>
+                <span>20m ago</span>
+              </div>
+          <div class="dropdown">
+            <img src="../images/notification-2-fill (1).svg" alt="" id="dropbell" />
+            <img src="../images/notification-dot.svg" alt="notification" />
+            <div id="myDropdown" class="dropdown-content">
+
+            </div>
+            <div class="item">
+              <img src="../images/dropdown-image.svg" alt="profile" />
+              <div class="info">
+                <h5>Miss Jennifer <a href="#">View</a></h5>
+                <p>Fake product everywhere</p>
+                <span>20m ago</span>
+              </div>
+            </div>
+            <div class="item">
+              <img src="../images/dropdown-image.svg" alt="profile" />
+              <div class="info">
+                <h5>Miss Jennifer <a href="#">View</a></h5>
+                <p>Fake product everywhere</p>
+                <span>20m ago</span>
+              </div>
+            </div>
+            <div class="item">
+              <img src="../images/dropdown-image.svg" alt="profile" />
+              <div class="info">
+                <h5>Miss Jennifer <a href="#">View</a></h5>
+                <p>Fake product everywhere</p>
+                <span>20m ago</span>
+              </div>
+            </div>
+            <div class="item">
+              <img src="../images/dropdown-image.svg" alt="profile" />
+              <div class="info">
+                <h5>Miss Jennifer <a href="#">View</a></h5>
+                <p>Fake product everywhere</p>
+                <span>20m ago</span>
+              </div>
+            </div>
+          </div> -->
+          </div>
+          <div class="hamburger-menu">
+            <div class="hamburger-icon">
+              <img
+                src="../images/menu-line.svg"
+                alt="menu-line"
+                class="menu-line"
+              />
+            </div>
+            <div class="menu-links" id="menuLinks">
+              <a href="../admin-dashboard/admin-dashboard.html" target="_self"
+                >Dashboard</a
+              >
+              <a
+                href="../product-verification/product-verification.html"
+                target="_blank"
+                >Verification</a
+              >
+              <a href="../product-report/product-report.html">Reports</a>
+              <a href="../Admin-awareness/awareness-page.html">Awareness</a>
+              <a href="../user-page/user-page.html">User</a>
+              <a href="../analytics/analytics.html">Analytics</a>
+              <a href="../profile-setting/profile-setting.html">Settings</a>
+              <a href="../login.html" class="logloglog">Logout</a>
+            </div>
+          </div>
+          <div class="profile">
+            <a href="#"
+              ><img src="../images/Ellipse 1.svg" alt="" id="profilePic"
+            /></a>
+          </div>
+          <div class="logout-dropdown">
+            <button class="drop-button">
+              <img src="../images/expand-up-down-line.svg" alt="" />
+            </button>
+            <div class="logout">
+              <a href="../login.html" class="logloglog">logout</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <nav>
+      <div class="nav">
+        <a href=".dashboard/dashboard.html" class="homepage">
+          <img src="../images/home-4-line.svg" alt="dashboard-icon" />Dashboard
+        </a>
+        <div class="multiselect">
+          <div class="selectBox" onclick="showBoxes()">
+            <div class="product">
+              <a href="#">
+                <img src="../images/box-3-line.svg" alt="" />Product
+                <i
+                  class="fa-solid fa-chevron-down fa-2xs"
+                  style="color: #00c503"
+                ></i
+              ></a>
+            </div>
+          </div>
+          <div id="checkboxes">
+            <a href="../product-verification/product-verification.html"
+              ><img
+                src="../images/search-normal.svg"
+                alt="Verification"
+              />Verification</a
+            >
+            <img src="" alt="" />
+            <a href="../product-report/product-report.html">
+              <img src="../images/danger.svg" alt="Report" />Report</a
+            >
+          </div>
+        </div>
+        <a href="../Admin-awareness/awareness-page.html">
+          <img src="../images/news-line.svg" alt="Awareness" />Awareness</a
+        >
+        <a href="../user-page/user-page.html">
+          <img src="../images/profile-circle.svg" alt="User" />Users
+        </a>
+        <a href="../analytics/analytics.html">
+          <img src="../images/bar-chart-2-line.svg" alt="analytics" />Analytics
+        </a>
+        <a href="../profile-setting/profile-setting.html">
+          <img
+            src="../images/settings-3-line.svg"
+            alt="settings-icon"
+          />Settings
+        </a>
+      </div>
+    </nav>
+    <main>
+      <div class="profile-setting">
+        <h1>Profile Settings</h1>
+        <p>Manage your account details and preferences</p>
+      </div>
+
+      <div class="profile-form">
+        <form class="profile-form-inner">
+          <div class="form-image">
+            <img src="../images/female.svg" alt="" id="profile-avatar" />
+            <input
+              type="file"
+              id="avatarInput"
+              accept="image/*"
+              style="display: none"
+            />
+          </div>
+          <div class="Form-fill">
+            <label for="name"><img src="../images/user.svg" alt="" /></label>
+            <input
+              type="text"
+              placeholder="Miss Jennifer"
+              id="fullname"
+              required
+            />
+          </div>
+          <div class="Form-fill">
+            <label for="name"
+              ><img src="../images/mail-line.svg" alt=""
+            /></label>
+            <input type="email" placeholder="Email" id="email" required />
+          </div>
+          <div class="Form-fill">
+            <label for="tel"><img src="../images/Group.svg" alt="" /></label>
+            <input type="tel" placeholder="Phone Number" id="phone" />
+          </div>
+          <div class="Form-fill">
+            <label for="location"
+              ><img src="../images/location.svg" alt=""
+            /></label>
+            <input type="text" placeholder="Location" id="location" required />
+          </div>
+          <!-- we cannot have function to change password here
+          <div class="Form-fill">
+            <label for="password"
+              ><img src="../images/lock.svg" alt=""
+            /></label>
+            <input type="password" placeholder="Change Password" />
+          </div>
+          -->
+          <div class="btn">
+            <button type="submit">Save Change</button>
+          </div>
+        </form>
+      </div>
+    </main>
+    <footer>
+      <div class="footer-logo">
+        <img src="../images/logo.svg" alt="Medcheck-logo" />
+        <a href="../admin-dashboard/admin-dashboard.html">MedCheck</a>
+      </div>
+      <hr class="divider" />
+      <div class="quick">
+        <ul>
+          <li class="solid-text">Quick</li>
+          <li>
+            <a href="../admin-dashboard/admin-dashboard.html">Dashboard</a>
+          </li>
+          <li>
+            <a href="../product-verification/product-verification.html"
+              >Verification</a
+            >
+          </li>
+          <li><a href="../product-report/product-report.html">Reports</a></li>
+          <li><a href="../awareness/awareness.html"></a></li>
+          <li><a href="../user-page/user-page.html">Users</a></li>
+          <li><a href="../analytics/analytics.html">Analytics</a></li>
+          <li>
+            <a href="../profile-setting/profile-setting.html">Settings</a>
+          </li>
+        </ul>
+      </div>
+      <div class="condition">
+        <div class="policy"><a href="#">Terms & Conditions</a></div>
+        <div class="policy"><a href="#">Privacy Policy</a></div>
+      </div>
+      <p class="right">&copy; 2025 Copyright. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+      var expanded = false;
+
+      function showBoxes() {
+        var checkboxes = document.getElementById("checkboxes");
+        if (!expanded) {
+          checkboxes.style.display = "block";
+          expanded = true;
+        } else {
+          checkboxes.style.display = "none";
+          expanded = false;
+        }
+      }
+    </script>
+    <script src="profile-setting.js"></script>
+  </body>
+</html>
